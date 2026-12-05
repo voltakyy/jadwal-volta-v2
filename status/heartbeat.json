@@ -1,18 +1,8 @@
 {
   "site": "https://voltakyy.github.io/jadwal-volta-v2/",
-  "updated_at": "2026-12-04T20:45:15.499Z",
+  "updated_at": "2026-12-05T20:25:08.686Z",
   "retention": 30,
   "checks": [
-    {
-      "checked_at": "2026-11-04T19:43:17.326Z",
-      "ok": true,
-      "http_status": 200,
-      "response_ms": 571,
-      "content_bytes": 228200,
-      "title": "Jadwal Kuliah — Muhammad Rizky Prasetya",
-      "commit": "b3185dd",
-      "run_id": "41899613599"
-    },
     {
       "checked_at": "2026-11-05T19:54:47.291Z",
       "ok": true,
@@ -302,6 +292,16 @@
       "title": "Jadwal Kuliah — Muhammad Rizky Prasetya",
       "commit": "d6e6743",
       "run_id": "47421737725"
+    },
+    {
+      "checked_at": "2026-12-05T20:25:08.686Z",
+      "ok": true,
+      "http_status": 200,
+      "response_ms": 419,
+      "content_bytes": 228200,
+      "title": "Jadwal Kuliah — Muhammad Rizky Prasetya",
+      "commit": "396a9ba",
+      "run_id": "47565277691"
     }
   ]
 }
